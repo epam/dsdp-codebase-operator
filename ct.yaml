@@ -1,0 +1,4 @@
+validate-maintainers: false
+chart-repos:
+  - codebase-operator=https://epam.github.io/edp-helm-charts/stable
+

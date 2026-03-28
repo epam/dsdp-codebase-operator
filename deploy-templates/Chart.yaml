@@ -1,0 +1,19 @@
+apiVersion: v2
+description: Wrapper Helm chart for codebase-operator from KRCI
+name: codebase-operator
+version: 2.28.0
+appVersion: 2.28.0
+type: application
+sources:
+  - https://github.com/epam/edp-codebase-operator
+maintainers:
+  - name: OSD-DDM
+home: https://docs.kuberocketci.io/
+keywords:
+  - wrapper
+  - operator
+  - codebase
+dependencies:
+  - name: codebase-operator
+    version: 2.29.1
+    repository: https://epam.github.io/edp-helm-charts/stable
