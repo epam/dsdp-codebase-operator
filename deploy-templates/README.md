@@ -4,17 +4,17 @@
 
 Wrapper Helm chart for codebase-operator from KRCI
 
-**Homepage:** <https://docs.kuberocketci.io/>
+**Homepage:** <https://github.com/epam/dsdp-codebase-operator>
 
 ## Maintainers
 
 | Name | Email | Url |
 | ---- | ------ | --- |
-| OSD-DDM |  |  |
+| DEV Team |  |  |
 
 ## Source Code
 
-* <https://github.com/epam/edp-codebase-operator>
+* <https://github.com/epam/dsdp-codebase-operator>
 
 ## Requirements
 

@@ -5,10 +5,10 @@ version: 2.28.0
 appVersion: 2.28.0
 type: application
 sources:
-  - https://github.com/epam/edp-codebase-operator
+  - https://github.com/epam/dsdp-codebase-operator
 maintainers:
-  - name: OSD-DDM
-home: https://docs.kuberocketci.io/
+  - name: DEV Team
+home: https://github.com/epam/dsdp-codebase-operator
 keywords:
   - wrapper
   - operator
